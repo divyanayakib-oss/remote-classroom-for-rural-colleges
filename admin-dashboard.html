@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f4f6f9;
+}
+
+header{
+background:#007BFF;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+.container{
+width:90%;
+margin:30px auto;
+}
+
+.cards{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+margin-bottom:30px;
+}
+
+.card{
+width:220px;
+background:white;
+padding:20px;
+text-align:center;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.card h2{
+color:#007BFF;
+margin-bottom:10px;
+}
+
+.actions{
+text-align:center;
+margin-top:20px;
+}
+
+.actions button{
+padding:12px 20px;
+margin:10px;
+border:none;
+border-radius:5px;
+font-size:16px;
+cursor:pointer;
+color:white;
+}
+
+.student{
+background:#28a745;
+}
+
+.faculty{
+background:#17a2b8;
+}
+
+.logout{
+background:#dc3545;
+}
+
+button:hover{
+opacity:0.9;
+}
+
+table{
+width:100%;
+margin-top:30px;
+border-collapse:collapse;
+background:white;
+}
+
+table,th,td{
+border:1px solid #ccc;
+}
+
+th{
+background:#007BFF;
+color:white;
+}
+
+th,td{
+padding:12px;
+text-align:center;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Admin Dashboard</h1>
+
+<p>Remote Classroom for Rural Colleges</p>
+
+</header>
+
+<div class="container">
+
+<div class="cards">
+
+<div class="card">
+<h2>250</h2>
+<p>Total Students</p>
+</div>
+
+<div class="card">
+<h2>35</h2>
+<p>Total Faculty</p>
+</div>
+
+<div class="card">
+<h2>18</h2>
+<p>Courses</p>
+</div>
+
+<div class="card">
+<h2>12</h2>
+<p>Online Classes</p>
+</div>
+
+</div>
+
+<div class="actions">
+
+<button class="student"
+onclick="window.location.href='student-dashboard.html'">
+Student Dashboard
+</button>
+
+<button class="faculty"
+onclick="window.location.href='faculty-dashboard.html'">
+Faculty Dashboard
+</button>
+
+<button class="logout"
+onclick="window.location.href='login.html'">
+Logout
+</button>
+
+</div>
+
+<table>
+
+<tr>
+<th>ID</th>
+<th>Recent Activity</th>
+<th>Status</th>
+</tr>
+
+<tr>
+<td>101</td>
+<td>New Student Registered</td>
+<td>Completed</td>
+</tr>
+
+<tr>
+<td>102</td>
+<td>Faculty Added</td>
+<td>Completed</td>
+</tr>
+
+<tr>
+<td>103</td>
+<td>Course Created</td>
+<td>Completed</td>
+</tr>
+
+</table>
+
+</div>
+
+</body>
+</html>

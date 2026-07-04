@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Dashboard</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f4f6f9;
+}
+
+header{
+background:#28a745;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+.container{
+width:90%;
+margin:30px auto;
+}
+
+.cards{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+margin-bottom:30px;
+}
+
+.card{
+width:220px;
+background:white;
+padding:20px;
+text-align:center;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.card h2{
+color:#28a745;
+margin-bottom:10px;
+}
+
+.actions{
+text-align:center;
+margin-bottom:30px;
+}
+
+.actions button{
+padding:12px 20px;
+margin:10px;
+border:none;
+border-radius:5px;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+.material{
+background:#007BFF;
+}
+
+.assignment{
+background:#ff9800;
+}
+
+.attendance{
+background:#6f42c1;
+}
+
+.logout{
+background:#dc3545;
+}
+
+button:hover{
+opacity:0.9;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+background:white;
+}
+
+table,th,td{
+border:1px solid #ccc;
+}
+
+th{
+background:#28a745;
+color:white;
+}
+
+th,td{
+padding:12px;
+text-align:center;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Student Dashboard</h1>
+
+<p>Remote Classroom for Rural Colleges</p>
+
+</header>
+
+<div class="container">
+
+<div class="cards">
+
+<div class="card">
+<h2>5</h2>
+<p>Enrolled Courses</p>
+</div>
+
+<div class="card">
+<h2>92%</h2>
+<p>Attendance</p>
+</div>
+
+<div class="card">
+<h2>3</h2>
+<p>Assignments</p>
+</div>
+
+<div class="card">
+<h2>12</h2>
+<p>Study Materials</p>
+</div>
+
+</div>
+
+<div class="actions">
+
+
+<button class="course"
+onclick="window.location.href='course-dashboard.html'" style="background-color: black;">
+    My Courses
+</button>
+
+<button class="course"
+onclick="window.location.href='study-material.html'" style="background-color: blue;">
+Study Material
+</button>
+
+<button class="assignment"
+onclick="window.location.href='assignment.html'">
+Assignment
+</button>
+
+<button class="attendence"
+onclick="window.location.href='attendence.html'" style="background-color: #007BFF;">
+Attendance
+</button>
+
+
+<button class="logout"
+onclick="window.location.href='login.html'">
+Logout
+</button>
+
+</div>
+
+<table>
+
+<tr>
+<th>Course</th>
+<th>Faculty</th>
+<th>Status</th>
+</tr>
+
+<tr>
+<td>Java Programming</td>
+<td>Dr. Kumar</td>
+<td>Completed</td>
+</tr>
+
+<tr>
+<td>Database Management</td>
+<td>Ms. Priya</td>
+<td>Ongoing</td>
+</tr>
+
+<tr>
+<td>Computer Networks</td>
+<td>Mr. Arun</td>
+<td>Upcoming</td>
+</tr>
+
+</table>
+
+</div>
+
+</body>
+</html>

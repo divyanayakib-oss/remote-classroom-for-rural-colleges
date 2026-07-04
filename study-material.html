@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Study Material</title>
+
+<style>
+body{
+font-family:Arial,sans-serif;
+background:skyblue;
+}
+
+.container{
+width:400px;
+margin:50px auto;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 0 10px gray;
+}
+
+h2{
+text-align:center;
+color:#007BFF;
+}
+
+input{
+width:100%;
+padding:10px;
+margin:10px 0;
+}
+
+button{
+width:100%;
+padding:10px;
+margin-top:10px;
+background:#007BFF;
+color:white;
+border:none;
+cursor:pointer;
+border-radius:5px;
+}
+
+.back{
+background:red;
+}
+</style>
+
+<script>
+function uploadMaterial(){
+alert("Study Material Uploaded Successfully!");
+}
+</script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Study Material</h2>
+
+<input type="text" placeholder="Course Name">
+
+<input type="text" placeholder="Material Title">
+
+<input type="file">
+<button onclick="search()">Search</button>
+<button onclick="uploadMaterial()">Upload</button>
+
+<button class="back"
+onclick="window.location.href='faculty-dashboard.html'">
+Back
+</button>
+
+</div>
+
+</body>
+</html>

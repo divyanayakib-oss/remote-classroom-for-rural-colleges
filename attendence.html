@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Attendance Management</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+}
+
+header{
+    background:#6f42c1;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.container{
+    width:400px;
+    background:white;
+    margin:40px auto;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+h2{
+    text-align:center;
+    color:#6f42c1;
+    margin-bottom:20px;
+}
+
+label{
+    font-weight:bold;
+}
+
+input,select{
+    width:100%;
+    padding:10px;
+    margin:10px 0 20px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#6f42c1;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#5a32a3;
+}
+
+.back{
+    margin-top:10px;
+    background:#dc3545;
+}
+
+.back:hover{
+    background:#c82333;
+}
+
+</style>
+
+<script>
+
+function submitAttendance(){
+    alert("Attendance Submitted Successfully!");
+}
+
+</script>
+
+</head>
+
+<body>
+
+<header>
+<h1>Attendance Management</h1>
+<p>Remote Classroom for Rural Colleges</p>
+</header>
+
+<div class="container">
+
+<h2>Mark Attendance</h2>
+
+<label>Student Name</label>
+<input type="text" placeholder="Enter Student Name">
+<label>Faculty</label>
+<input type="text" placeholder="Enter Faculty Name">
+<label>Register Number</label>
+<input type="text" placeholder="Enter Register Number">
+
+<label>Course</label>
+<input type="text" placeholder="Enter Course Name">
+
+<label>Attendance Status</label>
+<select>
+    <option>Select</option>
+    <option>Present</option>
+    <option>Absent</option>
+</select>
+
+<button onclick="submitAttendance()">Submit Attendance</button>
+
+<button class="back"
+onclick="window.location.href='faculty-dashboard.html'">
+Back to Faculty Dashboard
+</button>
+
+</div>
+
+</body>
+</html>

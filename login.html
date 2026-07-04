@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(to right,#4facfe,#00f2fe);
+}
+
+.container{
+width:400px;
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 0 20px rgba(0,0,0,0.2);
+text-align:center;
+}
+
+h2{
+color:#007BFF;
+margin-bottom:20px;
+}
+
+input,select{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:5px;
+font-size:16px;
+}
+
+button{
+width:100%;
+padding:12px;
+background:#007BFF;
+color:white;
+border:none;
+border-radius:5px;
+font-size:16px;
+cursor:pointer;
+margin-top:10px;
+}
+
+button:hover{
+background:#0056b3;
+}
+
+a{
+text-decoration:none;
+color:#007BFF;
+font-weight:bold;
+}
+
+p{
+margin-top:15px;
+}
+
+</style>
+
+<script>
+
+function loginUser(){
+
+var role=document.getElementById("role").value;
+
+if(role=="admin"){
+window.location.href="admin-dashboard.html";
+}
+else if(role=="student"){
+window.location.href="student-dashboard.html";
+}
+else if(role=="faculty"){
+window.location.href="faculty-dashboard.html";
+}
+else{
+alert("Please select a role.");
+}
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Login</h2>
+<label for="username">Username</label>
+<input type="text" id="username" placeholder="Username" required>
+
+<label for="password">Password</label>
+<input type="password" id="password" placeholder="Password" required>
+
+<label for="role">Role</label>
+<select id="role" required>
+<option value="">Select Role</option>
+<option value="admin">Admin</option>
+<option value="student">Student</option>
+<option value="faculty">Faculty</option>
+</select>
+
+<button onclick="loginUser()">Login</button>
+
+<p>
+Don't have an account?
+<a href="registration.html">Register</a>
+</p>
+
+</div>
+<script>
+
+function loginUser(){
+
+    var role = document.getElementById("role").value;
+
+    if(role === "admin"){
+        window.location.href = "admin-dashboard.html";
+    }
+    else if(role === "student"){
+        window.location.href = "student-dashboard.html";
+    }
+    else if(role === "faculty"){
+        window.location.href = "faculty-dashboard.html";
+    }
+    else{
+        alert("Please select a role.");
+    }
+
+}
+
+</script>
+</body>
+</html>

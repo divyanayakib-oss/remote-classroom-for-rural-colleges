@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Course Dashboard</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+}
+
+header{
+    background:#007BFF;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.container{
+    width:90%;
+    margin:30px auto;
+}
+
+.course-card{
+    background:white;
+    margin:20px 0;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.course-card h2{
+    color:#007BFF;
+    margin-bottom:10px;
+}
+
+.course-card p{
+    margin:8px 0;
+}
+
+button{
+    margin-top:10px;
+    padding:10px 20px;
+    background:#28a745;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#218838;
+}
+
+.back{
+    background:#dc3545;
+    margin-left:10px;
+}
+
+.back:hover{
+    background:#c82333;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Course Dashboard</h1>
+<p>Remote Classroom for Rural Colleges</p>
+</header>
+
+<div class="container">
+
+<div class="course-card">
+<h2>Java Programming</h2>
+<p><strong>Faculty:</strong> Dr. Kumar</p>
+<p><strong>Duration:</strong> 12 Weeks</p>
+<p><strong>Status:</strong> Ongoing</p>
+<button>View Course</button>
+</div>
+
+<div class="course-card">
+<h2>Database Management System</h2>
+<p><strong>Faculty:</strong> Ms. Priya</p>
+<p><strong>Duration:</strong> 10 Weeks</p>
+<p><strong>Status:</strong> Ongoing</p>
+<button>View Course</button>
+</div>
+
+<div class="course-card">
+<h2>Computer Networks</h2>
+<p><strong>Faculty:</strong> Mr. Arun</p>
+<p><strong>Duration:</strong> 8 Weeks</p>
+<p><strong>Status:</strong> Upcoming</p>
+<button>View Course</button>
+</div>
+
+<br>
+
+<button onclick="window.location.href='student-dashboard.html'" class="back">
+Back to Student Dashboard
+</button>
+
+</div>
+
+</body>
+</html>

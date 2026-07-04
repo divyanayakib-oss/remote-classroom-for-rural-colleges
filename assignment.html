@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Assignment</title>
+
+<style>
+
+body{
+font-family:Arial,sans-serif;
+background:#f4f6f9;
+}
+
+.container{
+width:400px;
+margin:50px auto;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 0 10px gray;
+}
+
+h2{
+text-align:center;
+color:#28a745;
+}
+
+input,textarea{
+width:100%;
+padding:10px;
+margin:10px 0;
+}
+
+button{
+width:100%;
+padding:10px;
+margin-top:10px;
+background:#28a745;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+.back{
+background:red;
+}
+
+</style>
+
+<script>
+
+function uploadAssignment(){
+alert("Assignment Uploaded Successfully!");
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Assignment Upload</h2>
+
+<input type="text" placeholder="Course Name">
+
+<input type="text" placeholder="Assignment Title">
+
+<textarea rows="5" placeholder="Assignment Description"></textarea>
+
+<input type="date">
+
+<label>Select Assignment File (PDF, DOC, PPT)</label>
+<input type="file" accept=".pdf,.doc,.docx,.ppt,.pptx">
+
+<button onclick="uploadAssignment()">
+Upload Assignment
+</button>
+
+<button class="back"
+onclick="window.location.href='faculty-dashboard.html'">
+Back
+</button>
+
+</div>
+
+</body>
+</html>
